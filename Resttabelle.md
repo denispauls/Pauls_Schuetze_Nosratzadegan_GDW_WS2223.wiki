@@ -1,0 +1,1 @@
+![](https://github.com/denispauls/Pauls_Schuetze_Nosratzadegan_GDW_WS2223/blob/main/Einkaufsliste.PNG)
