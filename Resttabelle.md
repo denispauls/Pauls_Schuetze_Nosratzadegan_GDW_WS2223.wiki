@@ -1,1 +1,8 @@
+![](https://github.com/denispauls/Pauls_Schuetze_Nosratzadegan_GDW_WS2223/blob/main/Uebersicht.PNG)
+![](https://github.com/denispauls/Pauls_Schuetze_Nosratzadegan_GDW_WS2223/blob/main/Konsument.PNG)
+![](https://github.com/denispauls/Pauls_Schuetze_Nosratzadegan_GDW_WS2223/blob/main/Lebensmittel.PNG)
 ![](https://github.com/denispauls/Pauls_Schuetze_Nosratzadegan_GDW_WS2223/blob/main/Einkaufsliste.PNG)
+![](https://github.com/denispauls/Pauls_Schuetze_Nosratzadegan_GDW_WS2223/blob/main/N%C3%A4hrstoff%20Api.PNG)
+![](https://github.com/denispauls/Pauls_Schuetze_Nosratzadegan_GDW_WS2223/blob/main/Kohlenstoffhydrate.PNG)
+![](https://github.com/denispauls/Pauls_Schuetze_Nosratzadegan_GDW_WS2223/blob/main/Eiwei%C3%9F.PNG)
+![](https://github.com/denispauls/Pauls_Schuetze_Nosratzadegan_GDW_WS2223/blob/main/Fett.PNG)
