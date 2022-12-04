@@ -1,0 +1,2 @@
+![](https://github.com/denispauls/Pauls_Schuetze_Nosratzadegan_GDW_WS2223/blob/main/Proof_of_Concept_1.png)
+![](https://github.com/denispauls/Pauls_Schuetze_Nosratzadegan_GDW_WS2223/blob/main/Proof_of_Concept_2.png)
