@@ -1,12 +1,12 @@
-Proof of Concept* 
+Proof of Concept* Denis
 
-Anwendungslogik* 
+Anwendungslogik* Arayn, Denis
 
-Rest Tabelle* 
+Rest Tabelle* Markus
 
-Projektbeschreibung* 
+Projektbeschreibung* Arayn, Denis  
 
-Domänenmodell -> Nährstoff APi Attribute hinzufügen; Beziehung von Api und Eiweiß, Fett, Kohlenhydrate ergänzen; Attribute bei Bezahlung hinzufügen* 
+Domänenmodell -> Nährstoff APi Attribute hinzufügen; Beziehung von Api und Eiweiß, Fett, Kohlenhydrate ergänzen; Attribute bei Bezahlung hinzufügen* Denis, Arayn, Markus
 
-Coden* 
+Coden* Denis, Markus
 Codematrix* 
