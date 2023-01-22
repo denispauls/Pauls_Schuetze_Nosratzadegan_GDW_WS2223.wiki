@@ -13,8 +13,8 @@ Codematrix*
 
 ***
 
-Präsentation: 1. Projektbeschreibung -> Aryan
-              2. Programm vorführen -> Denis
+Präsentation: 1. Projektbeschreibung -> Aryan> 
+              2. Programm vorführen -> Denis> 
               3. Domänenmodell -> Aryan
               4. Proof of Concept -> Denis
               5. Usecase -> Aryan
