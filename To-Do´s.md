@@ -11,6 +11,8 @@ Domänenmodell -> Nährstoff APi Attribute hinzufügen; Beziehung von Api und Ei
 Coden* Denis, Markus, Arayn
 Codematrix* 
 
+***
+
 Präsentation: 1. Projektbeschreibung -> Aryan
               2. Programm vorführen -> Denis
               3. Domänenmodell -> Aryan
@@ -21,3 +23,5 @@ Präsentation: 1. Projektbeschreibung -> Aryan
               8. Code 2 Markus
               9. Code 3 Aryan
 
+
+***
